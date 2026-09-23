@@ -5,14 +5,14 @@
   },
   "metadata": {
     "description": "Claude Code plugin to search free game UI assets (SVG/PNG) from your AI and save them straight into your project",
-    "version": "1.0.0"
+    "version": "2.0.0"
   },
   "plugins": [
     {
       "name": "game-ui-assets",
       "source": "./game-ui-assets",
-      "description": "Ask for 'a red confirm button' and it searches Free Game UI Assets and saves the SVG/PNG. Bundles an MCP server (auto-registered on install). All assets are CC0 (commercial use OK, no attribution).",
-      "version": "1.0.0",
+      "description": "Ask for 'a red confirm button' and it searches Free Game UI Assets and saves the SVG/PNG. Bundles a skill that drives the freegameui CLI (npx, no setup). All assets are CC0 (commercial use OK, no attribution).",
+      "version": "2.0.0",
       "category": "assets",
       "tags": ["game-dev", "ui", "svg", "assets", "cc0"],
       "keywords": ["game", "ui", "svg", "icon", "button", "panel", "assets", "cc0", "gamedev"]

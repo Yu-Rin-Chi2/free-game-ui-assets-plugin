@@ -1,16 +1,10 @@
 {
   "name": "game-ui-assets",
-  "description": "Search Free Game UI Assets from your AI and save SVG/PNG straight into your project. Bundles an MCP server (auto-registered on install). All assets are CC0 (commercial use OK, no attribution).",
-  "version": "1.0.0",
+  "description": "Search Free Game UI Assets from your AI and save SVG/PNG straight into your project. Bundles a skill that drives the freegameui CLI (npx, no setup). All assets are CC0 (commercial use OK, no attribution).",
+  "version": "2.0.0",
   "author": {
     "name": "Free Game UI Assets"
   },
   "repository": "https://github.com/Yu-Rin-Chi2/free-game-ui-assets-plugin",
-  "keywords": ["game", "ui", "svg", "icon", "button", "panel", "assets", "cc0", "gamedev"],
-  "mcpServers": {
-    "game-ui-assets": {
-      "type": "http",
-      "url": "https://mcp.freegameui.net/mcp"
-    }
-  }
+  "keywords": ["game", "ui", "svg", "icon", "button", "panel", "assets", "cc0", "gamedev"]
 }
