@@ -1,0 +1,44 @@
+{
+  "name": "freegameui",
+  "version": "1.0.0",
+  "description": "Search and download CC0 game UI assets (SVG / 512px PNG) from Free Game UI Assets — built for AI agents and humans alike.",
+  "type": "module",
+  "bin": {
+    "freegameui": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/cli.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "game",
+    "ui",
+    "svg",
+    "icon",
+    "button",
+    "panel",
+    "assets",
+    "cc0",
+    "gamedev",
+    "cli",
+    "ai-agent"
+  ],
+  "homepage": "https://freegameui.net/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yu-Rin-Chi2/free-game-ui-assets-plugin.git",
+    "directory": "cli"
+  },
+  "license": "CC0-1.0",
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "typescript": "^5.6.0"
+  }
+}
