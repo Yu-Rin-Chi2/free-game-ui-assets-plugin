@@ -45,14 +45,13 @@ Exit codes: `0` ok / `1` no results or not found / `2` usage error / `3` network
 
 ## Use with AI agents
 
-For Claude Code, install the plugin — it bundles a skill that drives this CLI:
+Install the skill that drives this CLI (Claude Code, Codex, Cursor, Gemini CLI and more):
 
 ```bash
-claude plugin marketplace add Yu-Rin-Chi2/free-game-ui-assets-plugin
-claude plugin install game-ui-assets@free-game-ui-assets
+npx skills add Yu-Rin-Chi2/free-game-ui-assets-plugin
 ```
 
-For other agents, see the [skill file](https://github.com/Yu-Rin-Chi2/free-game-ui-assets-plugin/blob/main/game-ui-assets/skills/find-game-ui-assets/SKILL.md) and copy it into your agent's instructions.
+See the [repository README](https://github.com/Yu-Rin-Chi2/free-game-ui-assets-plugin#setup) for a copy-paste setup prompt and other install options.
 
 ## License
 
